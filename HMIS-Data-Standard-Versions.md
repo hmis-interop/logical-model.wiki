@@ -1,5 +1,5 @@
 
-| *Common Name* | [ *Version #* ] | [ *Release Date*] | [ *Applicable Formats*]
+| *Common Name* | [ *Version #* ] | [ *Release Date*] | *Applicable Formats* |
 | --- | --- | --- |
 | 2004 | none | July 30, 2004 | CSV: none XML/XSD v2.8 |
 | 2010 | none | March 2010 |  | CSV: v3.0.3 XML/XSD: v.3.1.0
