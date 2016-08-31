@@ -6,4 +6,4 @@
 |2014 v1|2014 v1|May 2014|none|none|
 |2014 v2|2014 v2|August 2014|CSV: XML/XSD: [v4.0-latest](https://github.com/hmis-interop/xml/blob/v4.0-latest/src/HUD_HMIS.xsd)|10-1-2014 through 9-30-2015|
 |2015|2014 v3|July 2015|CSV: v4.1 XSD: [v4.1-latest](https://raw.githubusercontent.com/hmis-interop/xml/v4.1-latest/src/HUD_HMIS.xsd)|10-1-2015 through 9-30-2016|
-|2016|2014 v5|June 2016|CSV: v5.0 XSD: v5.0 |10-1-2016 through 9-30-2017| 
+|2016|2014 v5|August 2016|CSV: v5.1 XSD: v5.1 |10-1-2016 through 9-30-2017| 
