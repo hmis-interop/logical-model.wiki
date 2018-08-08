@@ -1,7 +1,7 @@
 
 |Common Name|Standard Version #|Release Date|Applicable Formats (latest bugfix)| Time Frame for Data |
 | --- | --- | --- | --- | --- |
-|2004|none|July 30, 2004|CSV: none XML/XSD v2.8|10-1-2004 through 9-30-2010 |
+|2004|[2004](https://github.com/hmis-interop/logical-model/blob/master/doc/2004/Data-and-Technical-Standards.pdf)|July 30, 2004|CSV: none XML/XSD v2.8|10-1-2004 through 9-30-2010 |
 |2010|none|March 2010|CSV: v3.0.3 XML/XSD: v.3.1.0|10-1-2010 through 9-30-2014|
 |none|2014 v1|May 2014|none|none|
 |2014|[2014 v2](https://github.com/hmis-interop/logical-model/blob/master/doc/2014/HMIS-Data-Dictionary.pdf)|August 2014|CSV: XML/XSD: [v4.0-latest](https://github.com/hmis-interop/xml/blob/v4.0-latest/src/HUD_HMIS.xsd)|10-1-2014 through 9-30-2015|
