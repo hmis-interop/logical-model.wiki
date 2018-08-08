@@ -1,7 +1,7 @@
 
 |Common Name|Standard Version #|Release Date|Applicable Formats (latest bugfix)| Time Frame for Data |
 | --- | --- | --- | --- | --- |
-|2004|[2004](https://github.com/hmis-interop/logical-model/blob/master/doc/2004/Data-and-Technical-Standards.pdf)|July 30, 2004|CSV: none XSD [v2.8](https://github.com/hmis-interop/logical-model/blob/master/doc/2004/HMIS-XML.pdf)|10-1-2004 through 9-30-2010 |
+|2004|[2004](https://github.com/hmis-interop/logical-model/blob/master/doc/2004/Data-and-Technical-Standards.pdf)|July 30, 2004|CSV: none XSD [v2.8](https://github.com/hmis-interop/logical-model/blob/master/doc/2004/HUD-HMIS.xsd)|10-1-2004 through 9-30-2010 |
 |2010|[2010](https://github.com/hmis-interop/logical-model/blob/master/doc/2010/Data-Standard.pdf)|March 2010|CSV: [v3.0.3](https://github.com/hmis-interop/logical-model/blob/master/doc/2010/HMIS-CSV.pdf) XSD: [v.3.1.0](https://github.com/hmis-interop/xml/blob/v3.1/src/HUD_HMIS.xsd)|10-1-2010 through 9-30-2014|
 |none|2014 v1|May 2014|none|none|
 |2014|[2014 v2](https://github.com/hmis-interop/logical-model/blob/master/doc/2014/HMIS-Data-Dictionary.pdf)|August 2014|CSV: [v4.0](https://github.com/hmis-interop/logical-model/blob/master/doc/2014/HMIS-CSV.pdf) XSD: [v4.0-latest](https://github.com/hmis-interop/xml/blob/v4.0-latest/src/HUD_HMIS.xsd)|10-1-2014 through 9-30-2015|
