@@ -1,5 +1,5 @@
 
-|Common Name|Standard Version #|Release Date|Applicable Formats (latest bugfix)| Time Frame for Data |
+|Common Name|Standard Version # Data Dictionary Link|Release Date|Applicable Formats (latest bugfix)| Time Frame for Data |
 | --- | --- | --- | --- | --- |
 |2004|[2004](https://github.com/hmis-interop/logical-model/blob/master/doc/2004/Data-and-Technical-Standards.pdf)|July 30, 2004|CSV: none XSD [v2.8](https://github.com/hmis-interop/logical-model/blob/master/doc/2004/HUD-HMIS.xsd)|10-1-2004 through 9-30-2010 |
 |2010|[2010](https://github.com/hmis-interop/logical-model/blob/master/doc/2010/Data-Standard.pdf)|March 2010|CSV: [v3.0.3](https://github.com/hmis-interop/logical-model/blob/master/doc/2010/HMIS-CSV.pdf) XSD: [v.3.1.0](https://github.com/hmis-interop/xml/blob/v3.1/src/HUD_HMIS.xsd)|10-1-2010 through 9-30-2014|
