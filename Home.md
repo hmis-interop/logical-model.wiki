@@ -1,8 +1,6 @@
 Welcome to the logical-model wiki!
 
-HMIS Logical Model Code Repository
-
-Visualization at:
+Visualization of the FY2022 HMIS Logical Model at:
 
 * https://alexandriaconsulting.com/webvowl/#iri=https://raw.githubusercontent.com/hmis-interop/logical-model/FY2022/src/logical-model.n3.owl
 
