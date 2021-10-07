@@ -1,4 +1,4 @@
-Welcome to the logical-model wiki!
+Welcome to the HMIS Logical Model wiki!
 
 Visualization of the FY2022 HMIS Logical Model at:
 
