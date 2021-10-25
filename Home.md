@@ -1,6 +1,7 @@
 Welcome to the HMIS Logical Model wiki!
 
 * Overview Doc for the FY2022 HMIS Logical Model
+
 https://github.com/hmis-interop/logical-model/blob/FY2022/doc/HMIS-logical-model-overview.pdf
 
 * Visualization of the FY2022 HMIS Logical Model at:
