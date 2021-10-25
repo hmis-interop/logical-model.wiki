@@ -13,6 +13,6 @@ https://github.com/hmis-interop/logical-model/blob/FY2022/doc/logical-model-clas
 
 https://tinyurl.com/yzuwtl88
 
-*[HMIS Data Standard Versions](HMIS-Data-Standard-Versions)
+* [HMIS Data Standard Versions](HMIS-Data-Standard-Versions)
 
 
